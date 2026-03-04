@@ -72,7 +72,7 @@ public class UUIDService {
     }
 
     // Sequential version: generates 100 UUIDs one at a time
-    public java.util.List<String> random100sSequentialStream(int count) {
+    public java.util.List<String> randomBulkSequentialStream(int count) {
         System.out.println(count + " Sequential Start: " + Instant.now());
 
         var uuids = Stream.generate(() -> generateUUID())
@@ -84,7 +84,7 @@ public class UUIDService {
     }
 
     // Parallel version: generates 100 UUIDs in parallel threads
-    public java.util.List<String> random100sParallelStream(int count) {
+    public java.util.List<String> randomBulkParallelStream(int count) {
         System.out.println(count + " Parallel Start: " + Instant.now());
 
         var uuids = Stream.generate(() -> generateUUID())

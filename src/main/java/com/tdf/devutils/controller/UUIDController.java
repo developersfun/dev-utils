@@ -22,8 +22,8 @@ public class UUIDController {
             @RequestParam(value = "strategy", defaultValue = "s") char strategy){
         if (strategy!='s' && strategy!='p') throw new RuntimeException("Invalid strategy: " + strategy);
         switch (strategy){
-            case 's': return uuidService.random100sSequentialStream(count).toString();
-            case 'p': return uuidService.random100sParallelStream(count).toString();
+            case 's': return uuidService.randomBulkSequentialStream(count).toString();
+            case 'p': return uuidService.randomBulkParallelStream(count).toString();
         }
         return null;
     }

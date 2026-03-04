@@ -1,4 +1,4 @@
-# Performance Benchmarks 📊
+# Performance Benchmarks 
 
 Detailed performance analysis and comparison of UUID generation strategies in Dev Utils.
 
@@ -18,9 +18,9 @@ Performance comparison on multi-core system (tested with 4-8 core CPUs).
 
 ### Key Insights
 
-- ⚠️ **Small datasets (< 5,000)**: Sequential is faster due to thread spawn/queueing overhead
-- ✅ **Medium datasets (50,000)**: Parallel shows first advantage (2.5×)
-- 🚀 **Large datasets (> 500,000)**: Parallel dominates with consistent 2.7× speedup
+- **Small datasets (< 5,000)**: Sequential is faster due to thread spawn/queueing overhead
+- **Medium datasets (50,000)**: Parallel shows first advantage (2.5×)
+- **Large datasets (> 500,000)**: Parallel dominates with consistent 2.7× speedup
 - **Crossover Point**: ~50,000 tasks (where parallel becomes beneficial)
 
 ### Why Parallel is Slow for Small Datasets?
@@ -45,7 +45,7 @@ For 500,000 tasks:
 
 ## Planned Comparisons (Roadmap)
 
-### Phase 1: Concurrent Collections (v1.1) ✅
+### Phase 1: Concurrent Collections (v1.1) 
 
 Strategy comparison matrix:
 
@@ -66,7 +66,7 @@ ExecutorService Benchmarks:
 - vs ParallelStream ForkJoinPool
 ```
 
-### Phase 2: Virtual Threads (Java 21+) (v1.2) 🔄
+### Phase 2: Virtual Threads (Java 21+) (v1.2)
 
 Test lightweight concurrency:
 ```
@@ -80,7 +80,7 @@ Platform Threads (100s max)
 - Platform Threads: Better CPU-bound performance
 - Hybrid: Best overall performance
 
-### Phase 3: Java 25 Structured Concurrency (v1.3) 🔮
+### Phase 3: Java 25 Structured Concurrency (v1.3) 
 
 Modern concurrency patterns:
 ```
@@ -153,7 +153,7 @@ Observed speedup: 2.7× (68% parallel efficiency)
 
 ---
 
-## Future Utilities 🛠️
+## Future Utilities 
 
 Expanding beyond UUID generation:
 
